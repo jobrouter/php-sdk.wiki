@@ -6,7 +6,7 @@ The example shown here only serves to illustrate how you can use Twig in your ow
 
 The structure can be as follows. 
 
-<img src="../images/SDK_Interfaces_TwigRendererInterface_Example.png" alt="SDK Interfaces TwigRendererInterface Example" title="SDK Interfaces TwigRendererInterface Example" />
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/SDK_Interfaces_TwigRendererInterface_Example.png" alt="SDK Interfaces TwigRendererInterface Example" title="SDK Interfaces TwigRendererInterface Example" />
 
 On the one hand, we have a templates directory and, within the template directory, an authorized components directory in the template directory. Both directories contain, in this example, only one Twig template. If you wish, you can add more Twig templates.
 

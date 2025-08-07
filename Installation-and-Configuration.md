@@ -80,7 +80,7 @@ If you want to use a different location for custom applications, this can be con
 
 In the input field _Custom Application Directory_, enter the directory you want to use.
 
-<img src="images/JR_Configuration_Paths_Application.png" alt="JobRouter configuration paths application" title="JobRouter configuration paths application">
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/JR_Configuration_Paths_Application.png" alt="JobRouter configuration paths application" title="JobRouter configuration paths application">
 
 This directory must be readable and executable by your web server user. Write permissions are only required for application developers.
 

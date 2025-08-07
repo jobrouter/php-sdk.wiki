@@ -39,7 +39,7 @@ Inside the custom_applications/ directory, create a new folder for your custom a
 
 For example: custom_applications/example-app/
 
-<img src="images/JR_Configuration_Example_of_Custom_Application.png" alt="JobRouter configuration example of custom application" title="JobRouter configuration example of custom application">
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/JR_Configuration_Example_of_Custom_Application.png" alt="JobRouter configuration example of custom application" title="JobRouter configuration example of custom application">
 
 In this new folder, create an index.php file. This file is the entry point of your application and must return a PHP closure following the SDK's expected format.
 
