@@ -189,4 +189,4 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 
 ## Output
 
-<img src="../images/SDK_Examples_Html.png" alt="SDK Examples Html" title="SDK Examples Html">
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/SDK_Examples_Html.png" alt="SDK Examples Html" title="SDK Examples Html">

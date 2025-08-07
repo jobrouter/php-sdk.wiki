@@ -37,4 +37,4 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 
 ## Output
 
-<img src="../images/SDK_Examples_Json.png" alt="SDK Examples Json" title="SDK Examples Json">
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/SDK_Examples_Json.png" alt="SDK Examples Json" title="SDK Examples Json">

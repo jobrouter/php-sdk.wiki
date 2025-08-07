@@ -185,4 +185,4 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 
 ## Output
 
-<img src="../images/SDK_Examples_Twig.png" alt="SDK Examples Twig" title="SDK Examples Twig">
+<img src="https://raw.githubusercontent.com/wiki/jobrouter/php-sdk/images/SDK_Examples_Twig.png" alt="SDK Examples Twig" title="SDK Examples Twig">
