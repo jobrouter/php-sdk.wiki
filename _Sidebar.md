@@ -1,6 +1,6 @@
 - [Overview of changes](https://github.com/jobrouter/php-sdk/wiki/Overview-of-changes)
 - [Introduction](https://github.com/jobrouter/php-sdk/wiki)
-- [Quickstart](https://github.com/jobrouter/php-sdk/wiki/Best-Practices)
+- [Quickstart](https://github.com/jobrouter/php-sdk/wiki/Quickstart)
 - [Installation and Configuration](https://github.com/jobrouter/php-sdk/wiki/Installation-and-Configuration)
 - [Building a  Custom Application](https://github.com/jobrouter/php-sdk/wiki/Building-a-Custom-Application)
 - [Calling a Custom Application](https://github.com/jobrouter/php-sdk/wiki/Calling-a-Custom-Application)
