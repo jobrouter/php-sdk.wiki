@@ -17,11 +17,13 @@ Custom Applications can be anything that adds additional functionality or value 
 - a profile page or personnel file for users in JobRouter®
 - any kind of web page that is shown somewhere in JobRouter® and requires access to JobRouter® data
 - ajax endpoints used to fetch data for dialogs
-- ajax endpoints for interactive dashboard widgets[^1]
-
-[^1]: The official Dashboard API only supports static widgets. If interaction and data exchange with the server is required, the endpoint could be created using the SDK.
+- ajax endpoints for interactive dashboard widgets<sup>[1](#footNote1)</sup>
 
 ## Intended Users for the JobRouter® PHP SDK
 The SDK is intended for developers with a solid understanding of PHP, including concepts such as closures and dependency injection.
 
 While deep expertise or years of experience are not required, users should be comfortable working with modern PHP development patterns in order to build and maintain custom applications effectively.
+
+---
+
+<a name="footNote1">1</a>: The official Dashboard API only supports static widgets. If interaction and data exchange with the server is required, the endpoint could be created using the SDK.
