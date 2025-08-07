@@ -184,4 +184,5 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 ```
 
 ## Output
-![SDK Examples Twig](../images/SDK_Examples_Twig.png)
+
+<img src="../images/SDK_Examples_Twig.png" alt="SDK Examples Twig" title="SDK Examples Twig">
