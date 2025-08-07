@@ -8,9 +8,9 @@ This example illustrates how you can implement the same functionality in differe
 
 We’ll demonstrate three typical approaches:
 
-1. [Raw HTML with PHP](examples/Create_Html_Output.md): Output is directly generated in PHP.
-2. [Twig Template Rendering](examples/Render_Html_with_Twig.md): A cleaner separation of logic and presentation using the Twig templating engine.
-3. [JSON Output](examples/Create_Json_Output.md): Returning structured user data as JSON, suitable for frontend frameworks or AJAX-based components.
+1. [Raw HTML with PHP](https://github.com/jobrouter/php-sdk/wiki/Create-Html-Output): Output is directly generated in PHP.
+2. [Twig Template Rendering](https://github.com/jobrouter/php-sdk/wiki/Render-Html-with-Twig): A cleaner separation of logic and presentation using the Twig templating engine.
+3. [JSON Output](https://github.com/jobrouter/php-sdk/wiki/Create-Json-Output): Returning structured user data as JSON, suitable for frontend frameworks or AJAX-based components.
 
 Each version uses the same SDK interface to access user information, but handles the output differently.
 
@@ -21,14 +21,14 @@ Each version uses the same SDK interface to access user information, but handles
 
 Each rendering method serves a different use case. Here’s a quick guide to help you choose the right one for your custom application:
 
-## [Raw HTML (PHP-based rendering)](examples/Create_Html_Output.md)
+## [Raw HTML (PHP-based rendering)](https://github.com/jobrouter/php-sdk/wiki/Create-Html-Output)
 
 Ideal for quick prototypes, admin tools, or simple outputs that don’t require much structure.
 
 - :white_check_mark: Fast and straightforward
 - :x: Becomes harder to maintain with growing complexity
 
-## [Twig Templating](examples/Render_Html_with_Twig.md)
+## [Twig Templating](https://github.com/jobrouter/php-sdk/wiki/Render-Html-with-Twig)
 
 Best suited for applications with a UI that needs to be cleanly separated from business logic.
 
@@ -36,7 +36,7 @@ Best suited for applications with a UI that needs to be cleanly separated from b
 - :white_check_mark: Great for multi-language support and reusable templates
 - :x: Requires including and configuring Twig (if not already part of your project)
 
-## [JSON Output (e.g. for AJAX/REST)](examples/Create_Json_Output.md)
+## [JSON Output (e.g. for AJAX/REST)](https://github.com/jobrouter/php-sdk/wiki/Create-Json-Output)
 
 Useful when building dynamic frontends (e.g. with JavaScript or React) or providing API-like endpoints.
 

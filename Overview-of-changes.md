@@ -4,7 +4,7 @@ All changes to the JobRouter® PHP SDK are listed here.
 
 ## Changes in version 2024.1.21
 
-[Twig Templateing](interfaces/TwigRendererInterface.md) added
+[Twig Templateing](https://github.com/jobrouter/php-sdk/wiki/TwigRendererInterface) added
 
 ## Changes in version 2024.1
 

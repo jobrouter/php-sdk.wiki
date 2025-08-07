@@ -98,4 +98,4 @@ You should see the following result:
 
 Now change the variable `$userName` in your script to an existing user and execute the script again.
 
-If you have any issues, please see the [Troubleshooting](Troubleshooting.md) section, if not Congratulations! You just created your first custom application.
+If you have any issues, please see the [Troubleshooting](https://github.com/jobrouter/php-sdk/wiki/Troubleshooting) section, if not Congratulations! You just created your first custom application.

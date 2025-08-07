@@ -63,7 +63,7 @@ Here’s what you need to know:
 > [!TIP]
 > Think of it like ordering tools for a task — you just list what you need, and the SDK hands them to you, ready to use.
 
-For all available interfaces please see the [Interfaces](Interfaces.md) section.
+For all available interfaces please see the [Interfaces](https://github.com/jobrouter/php-sdk/wiki/Interfaces) section.
 
 ## Output Example
 
