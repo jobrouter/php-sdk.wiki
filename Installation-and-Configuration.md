@@ -89,4 +89,4 @@ Once configured, make sure to:
 - Run `composer require jobrouter/sdk` inside the new directory to (re)install the SDK and dependencies.
 
 > [!IMPORTANT] 
-> Please note: Do not create a folder names custom-applications (with a dash) within the JobRouter root directory to use it as custom path. More information can be found [here](Calling_a_Custom_Application.md).
+> Please note: Do not create a folder names custom-applications (with a dash) within the JobRouter root directory to use it as custom path. More information can be found [here](https://github.com/jobrouter/php-sdk/wiki/Calling-a-Custom-Application).
