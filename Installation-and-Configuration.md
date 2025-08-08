@@ -72,7 +72,7 @@ http(s)://[jobrouter-url]/custom-applications/example-app/
 Each application is isolated by its directory and can include additional PHP files or subfolders as needed.
 
 > [!IMPORTANT] 
-> Please note: The path in the URL - `custom-applications` - is always the same and written with a <ins>dash</ins> instead of an <ins>underscore</ins>. Do not confuse it with the name of the directory where the custom applications are located. By default, that is `custom_applications` (written with an underscore, not a dash) but it has nothing to do with the URL. For more information check [here](Calling_a_Custom_Application.md).
+> Please note: The path in the URL - `custom-applications` - is always the same and written with a <ins>dash</ins> instead of an <ins>underscore</ins>. Do not confuse it with the name of the directory where the custom applications are located. By default, that is `custom_applications` (written with an underscore, not a dash) but it has nothing to do with the URL. For more information check [here](https://github.com/jobrouter/php-sdk/wiki/Calling-a-Custom-Application).
 
 ## Custom Path Configuration
 
