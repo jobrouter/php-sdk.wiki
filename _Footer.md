@@ -1,4 +1,4 @@
-JobRouter AG | Mannheim | Germany
+JobRouter GmbH | Mannheim | Germany
 
 Our Social Profiles:
 
