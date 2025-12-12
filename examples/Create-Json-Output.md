@@ -29,7 +29,7 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 
         header('Content-Type: application/json');
         echo json_encode($employeeData);
-    } catch (\NoInstanceFoundException) {
+    } catch (\JobRouterException) {
         echo '<h3 style="color: #f44;">The user is not authenticated!</h3>';
     }
 };

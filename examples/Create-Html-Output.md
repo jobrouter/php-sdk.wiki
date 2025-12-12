@@ -49,7 +49,7 @@ return function (UserManagerInterface $userInterface, PathsInterface $pathsInter
 
         // Output the final profile page
         echo $template;
-    } catch (\NoInstanceFoundException) {
+    } catch (\JobRouterException) {
         echo '<h3 style="color: #f44;">The user is not authenticated!</h3>';
     }
 };

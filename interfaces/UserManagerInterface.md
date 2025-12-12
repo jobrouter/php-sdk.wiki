@@ -45,7 +45,7 @@ return function (UserManagerInterface $userManagerInterface): void {
 
         $userByName = $userManagerInterface->getUserByUsername('example_user');
         // Do something with the $userByName
-    } catch (\NoInstanceFoundException) {
+    } catch (\JobRouterException) {
         echo '<h3 style="color: #f44;">The user does not exist!</h3>';
     }
 };

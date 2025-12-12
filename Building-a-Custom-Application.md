@@ -20,7 +20,7 @@ return function (UserManagerInterface $userInterface, ConnectionManagerInterface
         $userByName = $userInterface->getUserByUsername($userName);
 
         echo '<h3 style="color: #f44;">User Fullname from Interface: ' . $userByName->getFullName() . '</h3>';
-    } catch (\NoInstanceFoundException) {
+    } catch (\JobRouterException) {
         echo '<h3 style="color: #f44;">The user ' . $userName . ' does not exist!</h3>';
     }
 
